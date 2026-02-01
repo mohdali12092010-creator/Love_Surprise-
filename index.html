@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>I Made Something For You 💗</title>
+<style>
+  body { margin:0; font-family: 'Arial Rounded MT Bold', Arial, sans-serif; background:#ffe6ef; color:#333; }
+  .page { display:none; min-height:100vh; padding:40px 20px; box-sizing:border-box; }
+  .page.active { display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  h1 { color:#ff4d88; text-align:center; }
+  p { max-width:700px; text-align:center; line-height:1.6; }
+  .btns { margin-top:20px; }
+  button { background:#ff4d88; color:white; border:none; padding:12px 20px; margin:8px; border-radius:999px; font-size:16px; cursor:pointer; }
+  button.alt { background:#999; }
+  .card { background:white; border-radius:20px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.1); max-width:800px; }
+  .gifts { display:flex; gap:20px; }
+  .gift { width:120px; height:120px; background:#ffd1e3; border-radius:20px; display:flex; align-items:center; justify-content:center; cursor:pointer; }
+  .coupon { border:2px dashed #ff4d88; padding:20px; border-radius:16px; margin:10px 0; }
+  .nav { margin-top:20px; }
+</style>
+</head>
+<body>
+
+<div id="p1" class="page active">
+  <div class="card">
+    <h1>hey! i made something for you</h1>
+    <p>do you wanna see? 🥺💗</p>
+    <div class="btns">
+      <button onclick="go(3)">YES</button>
+      <button class="alt" onclick="go(2)">NO</button>
+    </div>
+  </div>
+</div>
+
+<div id="p2" class="page">
+  <div class="card">
+    <h1>HOW DARE YOU 😤</h1>
+    <p>okay okay, try again 😼</p>
+    <button onclick="go(1)">TRY AGAIN</button>
+  </div>
+</div>
+
+<div id="p3" class="page">
+  <div class="card">
+    <h1>GIFT FOR YOU 🎁</h1>
+    <p>click any gift to open</p>
+    <div class="gifts">
+      <div class="gift" onclick="go(4)">🎀</div>
+      <div class="gift" onclick="go(4)">🎀</div>
+      <div class="gift" onclick="go(4)">🎀</div>
+    </div>
+  </div>
+</div>
+
+<div id="p4" class="page">
+  <div class="card">
+    <h1>💌</h1>
+    <p>
+      I’ve been trying to put into words how much you mean to me.
+      Every day with you feels warmer, brighter, and more like home.
+    </p>
+    <button onclick="go(5)">NEXT</button>
+  </div>
+</div>
+
+<div id="p5" class="page">
+  <div class="card">
+    <h1>Proof that love looks like this ❤️</h1>
+    <p>(Replace this with your photos later)</p>
+    <button onclick="go(6)">NEXT</button>
+  </div>
+</div>
+
+<div id="p6" class="page">
+  <div class="card">
+    <h1>LOVE COUPONS 🎟️</h1>
+    <div class="coupon">💋 Free Kisses — redeem anytime</div>
+    <div class="coupon">🍿 Movie Night — your pick</div>
+    <div class="coupon">🧸 Free Snuggles — unlimited</div>
+    <div class="nav">
+      <button onclick="go(7)">NEXT</button>
+    </div>
+  </div>
+</div>
+
+<div id="p7" class="page">
+  <div class="card">
+    <h1>It’s always you 💗</h1>
+    <p>No matter where life takes us, I’m grateful it brought me to you.</p>
+  </div>
+</div>
+
+<script>
+function go(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('p'+n).classList.add('active');
+}
+</script>
+
+</body>
+</html>
